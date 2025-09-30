@@ -1,0 +1,13 @@
+
+mqtt:
+  enabled: false
+  host: "localhost"
+  port: 1883
+  topic_prefix: "plant/loads"
+plant:
+  peak_limit_kw: 500
+  deferrable_load_ids: [ "L03", "L05", "L07" ]
+  control_interval_sec: 5
+simulation:
+  num_loads: 10
+  seed: 42
